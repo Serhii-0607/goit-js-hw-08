@@ -83,13 +83,13 @@ gallery.innerHTML = `${markup}`;
 
 gallery.addEventListener('click', e => {
   e.preventDefault();
-  console.dir(e.target.getAttribute('data-source'));
-
-  basicLightbox
-    .create(
-      `
+  if (e.target.tagName == 'IMG') {
+    basicLightbox
+      .create(
+        `
 		<img width="1112" height="640" src="${e.target.getAttribute('data-source')}">
 	`
-    )
-    .show();
+      )
+      .show();
+  }
 });
