@@ -88,7 +88,7 @@ gallery.addEventListener('click', e => {
   basicLightbox
     .create(
       `
-		<img width="1400" height="900" src="${e.target.getAttribute('data-source')}">
+		<img width="1112" height="640" src="${e.target.getAttribute('data-source')}">
 	`
     )
     .show();
